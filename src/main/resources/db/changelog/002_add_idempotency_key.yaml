@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-add-idempotency-key
+      author: wasi
+      changes:
+        - addColumn:
+            tableName: events
+            columns:
+              - column:
+                  name: idempotency_key
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+        - addUniqueConstraint:
+            tableName: events
+            columnNames: idempotency_key
+            constraintName: uq_events_idempotency_key

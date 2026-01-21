@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "liquibase": "^4.28.1",
+    "postgres": "^3.4.8",
+    "react": "^19.2.3",
+    "react-spring": "^10.0.3",
+    "reactstrap": "^9.2.3",
+    "springboot": "^0.1.0",
+    "validation": "^0.0.1"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^2.21.0"
+  }
+}

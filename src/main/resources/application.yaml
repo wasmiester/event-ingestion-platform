@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/eip
+    username: eip_user
+    password: eip_pass
+  jpa:
+    hibernate:
+      ddl-auto: none
