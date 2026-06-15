@@ -1,4 +1,5 @@
 # Event Ingestion Platform
+It’s a backend service that safely receives events from clients, validates them, prevents duplicates, and stores flexible event data reliably in a database.
 
 A production-oriented **event ingestion API** built with Spring Boot and PostgreSQL, designed to safely ingest events with **idempotent writes**, **schema versioning**, and **flexible JSON payloads**.
 
@@ -52,10 +53,11 @@ Liquibase manages database schema evolution.
 
 ## Architecture
 
+```bash
 Controller → Service → Repository → PostgreSQL
 |
 └── Idempotency logic
-
+```
 
 ## API Usage
 
